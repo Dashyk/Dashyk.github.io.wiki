@@ -11,4 +11,6 @@ Our goal was to create a product that combines 4 fundamental features.
 [FULL FEATURES LIST & DOCUMENTATION](https://unionassets.com/ultimate-logger/manual)
 
 The plugin is fully compatible with all [Stan's Assets Products](https://www.assetstore.unity3d.com/en/#!/publisher/2256) or any other plugin you can get from the Asset Store!
+
+
  
