@@ -1,6 +1,6 @@
                                         **  Ultimate Logger**
                                              Price: Free
-                                             Category: [Utilities](https://unionassets.com/catalog/unity-editor/utilities)
+                                             Category: [d](https://unionassets.com/catalog/unity-editor/utilities)
                                              Publisher: Stan's Assets
 
 ![](https://d19oqafiwfkr0c.cloudfront.net/asset-image/fee042a9-58cfcc608af54.jpg)  
