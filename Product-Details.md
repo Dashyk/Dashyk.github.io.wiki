@@ -1,4 +1,10 @@
-![](https://d19oqafiwfkr0c.cloudfront.net/asset-image/fee042a9-58cfcc608af54.jpg)
+                                        **  Ultimate Logger**
+                                             Price: Free
+                                             Category: [Utilities](https://unionassets.com/catalog/unity-editor/utilities)
+                                             Publisher: Stan's Assets
+
+![](https://d19oqafiwfkr0c.cloudfront.net/asset-image/fee042a9-58cfcc608af54.jpg)  
+
 
 Let me tell you about the new plugin from Stan's Assets - The Ultimate Logger!
 Our goal was to create a product that combines 4 fundamental features.
